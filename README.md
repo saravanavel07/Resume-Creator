@@ -1,202 +1,142 @@
-# Resume Correct App
+<div align="center">
 
-A modern ATS-focused resume optimization platform that helps job seekers improve resume quality, align with job descriptions, and generate recruiter-friendly documents with a professional, clean, and ATS-safe output.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120b14,45:7f1d1d,100:ef4444&height=200&section=header&text=Resume%20Correct%20App&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Resume Correct App banner" />
 
-This application analyzes resume content, highlights weak points, suggests improvements, and provides a structured workflow for resume writing, optimization, and export.
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3000&pause=900&color=F87171&center=true&vCenter=true&width=720&lines=Build+stronger%2C+ATS-ready+resumes;Analyze.+Improve.+Get+noticed.;Your+next+career+move+starts+here." alt="Animated project tagline" />
 
-## Overview
+<p><strong>An ATS-focused resume analyzer, editor, and export toolkit.</strong></p>
 
-Resume Correct App is designed to help candidates:
+<p>
+  <a href="https://github.com/saravanavel07/Resume-Creator"><img src="https://img.shields.io/badge/Project-Resume%20Correct-ef4444?style=for-the-badge&logo=readme&logoColor=white" alt="Project" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-99%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 99 percent" />
+  <img src="https://img.shields.io/badge/Status-Open%20Source-22c55e?style=for-the-badge" alt="Open source" />
+</p>
 
-- Analyze ATS compatibility and resume quality
-- Compare resumes against target job descriptions
-- Identify weak phrases and missing content
-- Improve bullet points using stronger action verbs and measurable outcomes
-- Apply company-specific ATS best practices
-- Export polished resumes in ATS-friendly layouts
+<p><code>✦ · · ✧ · · ✦ · · ✧ · · ✦ · · ✧ · · ✦</code></p>
 
-It combines a React + TypeScript frontend with a local analysis engine and supports both interactive editing and export workflows.
+</div>
 
-## Key Features
+## ✨ About
 
-### ATS Resume Analysis
-- Real-time scoring of resume strength and ATS compliance
-- Detailed feedback on missing keywords, weak language, and formatting issues
-- Role-specific evaluation against job descriptions
+Resume Correct App helps job seekers evaluate and improve resumes for applicant tracking systems (ATS). Compare a resume with a target job description, review actionable feedback, edit content, track score history, and export a polished document.
 
-### Resume Optimization Engine
-- Auto-rework suggestions for passive or generic bullet points
-- Stronger action verbs and quantified impact language
-- Structured recommendation flow for improving weak sections
+## 🚀 Features
 
-### Company-Specific ATS Presets
-- Tailored resume guidance for different hiring systems and employers
-- Preset optimization strategies for major company formats and hiring frameworks
-- Better alignment for workday, taleo, and specialized ATS environments
+- **ATS analysis:** Review resume quality, keyword alignment, and common ATS issues.
+- **Job-description matching:** Compare resume content with a target role.
+- **Guided improvements:** Find weak phrases and get suggestions for stronger, measurable bullet points.
+- **Resume editor:** Update contact details, summary, work experience, education, skills, and projects.
+- **Company-focused guidance:** Explore ATS best practices and format recommendations.
+- **Score history:** Keep snapshots as you refine a resume.
+- **Preview and export:** Prepare ATS-conscious layouts and export documents.
+- **Animated interface:** Motion-powered floating symbols, glowing rings, and small drifting particles decorate the app background.
 
-### Resume Builder and Editor
-- Editable resume sections for contact details, summary, experience, education, skills, and projects
-- Guided improvement workflow for specific ATS issues
-- Live updates to reflect changes instantly
+## 🧰 Tech stack
 
-### Resume History and Tracking
-- Score snapshots over time
-- Historical resume analysis for iterative improvement
-- Resume refinement through repeated evaluation cycles
+The icons below use the original logos and are intentionally displayed at a larger size.
 
-### Export and Preview
-- ATS-safe preview layouts for polished presentation
-- PDF and document-style export support
-- Clean formatting suitable for recruiter review and printing
+<div align="center">
 
-## Tech Stack
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="84" height="84" alt="React" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="84" height="84" alt="TypeScript" /></a>
+<a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="84" height="84" alt="Vite" /></a>
+<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="84" height="84" alt="Tailwind CSS" /></a>
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="84" height="84" alt="Node.js" /></a>
+<a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="84" height="84" alt="Express" /></a>
 
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS
-- Express
-- Docx export support
-- HTML to PDF generation
-- Lucide icons
-- Motion animations
+<br />
 
-## Architecture
+<img src="https://img.shields.io/badge/Motion-Animations-8B5CF6?style=for-the-badge" alt="Motion animations" />
+<img src="https://img.shields.io/badge/Google%20Gemini-AI%20SDK-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini SDK" />
+<img src="https://img.shields.io/badge/PDF%20%2B%20DOCX-Export-B91C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF and DOCX export" />
 
-The app is structured as a full-stack frontend experience with a local analysis engine and server-side entry point:
+</div>
 
-- `App.tsx` — main application shell and workflow orchestration
-- `server.ts` — Express server and API endpoints
-- `atsParser.ts` — ATS analysis logic and resume evaluation rules
-- `ResumeEditor.tsx` — resume editing experience
-- `AnalysisResults.tsx` — scoring dashboard and optimization feedback
-- `ATSPreviewExport.tsx` — export and preview module
-- `sampleResumes.ts` — sample data for testing and demonstration
-- `resumeTemplates.ts` — resume template definitions
+**Also used:** React 19, Express, Vite, Tailwind CSS 4, Motion, Lucide React, Recharts, `@google/genai`, `docx`, `html2pdf.js`, `pdfjs-dist`, and Mammoth.
 
-## Getting Started
+## 🏁 Getting started
 
-### Prerequisites
+### Requirements
 
 - Node.js 18 or later
-- npm or bun
+- npm or Bun
+- A Gemini API key if using Gemini-powered functionality
 
-### Installation
+### Install and run
 
 ```bash
+# Install dependencies
 npm install
-```
 
-### Run the app locally
-
-```bash
+# Start the development server
 npm run dev
 ```
 
-This starts the development server and serves the application locally.
-
-### Production build
+### Build and run in production
 
 ```bash
 npm run build
-```
-
-### Start production build
-
-```bash
 npm run start
 ```
 
-## Available Scripts
+### Available scripts
 
-```bash
-npm run dev      # Start development server
-npm run build    # Build frontend and server bundle
-npm run start    # Run production server
-npm run preview  # Preview the built frontend
-npm run clean    # Remove dist artifacts
-npm run lint     # Type-check the project
-```
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the frontend and bundle the server |
+| `npm run start` | Start the production server |
+| `npm run preview` | Preview the Vite production build |
+| `npm run lint` | Run the TypeScript checks |
+| `npm run clean` | Remove generated build artifacts |
 
-## Environment Variables
+## 🔐 Environment variables
 
-This project includes an example environment file:
-
-- `env.example`
-
-Example:
+Copy `env.example` to `.env` and set values required by your environment:
 
 ```env
-GEMINI_API_KEY="MY_GEMINI_API_KEY"
-APP_URL="MY_APP_URL"
+GEMINI_API_KEY=your_gemini_api_key
+APP_URL=http://localhost:3000
 ```
 
-## Project Structure
+Keep secrets out of source control. The Gemini key is only needed for Gemini API calls; local resume analysis is also available in the app.
 
-```text
-Resume-Creator/
-├── App.tsx
-├── ATSPreviewExport.tsx
-├── AnalysisResults.tsx
-├── AutoReworkEngine.tsx
-├── AtsBestPracticesDrawer.tsx
-├── Navbar.tsx
-├── ResumeEditor.tsx
-├── ResumeInputTab.tsx
-├── ScoreGauge.tsx
-├── ScoreHistory.tsx
-├── atsParser.ts
-├── companyAtsFormats.ts
-├── docxExport.ts
-├── documentExtract.ts
-├── env.example
-├── index.css
-├── index.html
-├── main.tsx
-├── metadata.json
-├── package.json
-├── resumeTemplates.ts
-├── sampleResumes.ts
-├── scoreHistory.ts
-├── server.ts
-├── tsconfig.json
-├── types.ts
-├── vite.config.ts
-├── README.md
-└── bun.lock
-```
+## 🗂️ Main modules
 
-## Privacy and Data Handling
+| Module | Responsibility |
+| --- | --- |
+| `App.tsx` | Main app shell and workflow state |
+| `atsParser.ts` | Local resume analysis and text formatting |
+| `ResumeEditor.tsx` | Resume editing experience |
+| `AnalysisResults.tsx` | Analysis scores and improvement feedback |
+| `ATSPreviewExport.tsx` | Resume preview and export workflow |
+| `MotionBackground.tsx` | Animated background symbols and mini particles |
+| `server.ts` | Express server entry point |
+| `resumeTemplates.ts` | Resume template definitions |
+| `sampleResumes.ts` | Example resume data |
 
-The application is designed with privacy in mind. Resume parsing, scoring, and optimization logic can be run locally in the browser, helping users work on personal career data without exposing sensitive resume information unnecessarily.
+## 🌌 Animated details
 
-## Why This Project Matters
+The application itself includes live Motion animations: subtle floating icons, rotating outline rings, and tiny red particles drifting across a dark background. The animated heading and large technology logos above add a lively README presentation; GitHub README rendering does not execute custom page CSS or JavaScript.
 
-Many job applicants struggle with resumes that are technically complete but not optimized for ATS or recruiter review. This project addresses that gap by helping users:
+<div align="center">
 
-- improve keyword alignment with job descriptions
-- reduce common ATS errors
-- write stronger impact-focused bullet points
-- present information in a cleaner, recruiter-friendly format
+<code>· ✦ · · ✧ · ✦ · · ✧ · · ✦ · · ✧ · ✦ ·</code>
 
-## License
+</div>
 
-This project does not currently include an explicit license file. Please check with the repository owner before using it for commercial or production distribution.
+## 🤝 Contributing
 
-## Contributing
+Contributions are welcome. Ideas include improving ATS analysis, adding templates, refining editing and export workflows, and expanding document parsing. Open an issue or pull request with a clear description of the proposed change.
 
-Contributions are welcome. You can help by:
+## 📄 License
 
-- improving ATS evaluation logic
-- refining UI/UX for better resume editing flow
-- adding more ATS-specific templates
-- enhancing export quality and formatting
-- expanding the document parser and analysis features
+This repository does not currently include an explicit license. Please contact the repository owner before redistributing or using it commercially.
 
-## Contact
+<div align="center">
 
-For questions, suggestions, or collaboration opportunities, please connect via the repository owner or project maintainer on GitHub.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,55:7f1d1d,100:120b14&height=100&section=footer" alt="Red animated-style footer" />
 
----
+<sub>Built with care for clearer resumes and better career opportunities.</sub>
 
-Built with a focus on ATS compliance, resume clarity, and job-ready career presentation.
+</div>
